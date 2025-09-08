@@ -1,0 +1,18 @@
+# .gitignore
+__pycache__/
+*.pyc
+*.pt
+.env
+.conda
+.vscode/
+# 忽略yolov5子模块的.git目录，避免嵌套仓库警告
+/yolov5/.git/
+# 忽略yolov5/runs目录下的所有实验结果
+/yolov5/runs/
+# 忽略数据集缓存和临时文件
+*.cache
+*.DS_Store
+# 忽略datasets
+/datasets/
+
+yolov5s.pt

@@ -1,0 +1,12 @@
+# requirements.txt
+# YOLOv5官方依赖
+
+# 基础依赖
+numpy
+pandas
+opencv-python
+matplotlib
+torch>=1.7
+requests
+seaborn
+# YOLOv5官方仓库会自动安装其它依赖
